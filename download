@@ -1,0 +1,214 @@
+/* ═══════════════════════════════════════════
+   CONSVECTUM — i18n (Translations)
+═══════════════════════════════════════════ */
+
+const i18n = {
+  tr: {
+    "hero.eyebrow":"Stratejik Tedarik Ekosistemi",
+    "hero.h1":"Tedarik Sürecini<br><em>%60 Hızlandırın</em>",
+    "hero.sub":"Fiyat şeffaflığı, gerçek zamanlı karşılaştırma ve otomatik yaşam döngüsü yönetimi — EPC yüklenicileri ve sanayi liderleri için özel tasarım.",
+    "hero.cta1":"Demo Talep Et","hero.cta2":"Çözüme Bak",
+    "hero.s1":"Daha Hızlı Tedarik","hero.s2":"Ortalama Teklif Sayısı","hero.s3":"İşlem Hacmi","hero.s4":"Ülke",
+    "ticker.label":"Piyasa Endeksleri",
+    "ind.label":"Hizmet Verilen Sektörler",
+    "ind.title":"Kritik sektörler için <em>özel altyapı</em>",
+    "ind.epc":"EPC & İnşaat","ind.epc.desc":"Büyük ölçekli altyapı, konut ve ticari proje tedariki",
+    "ind.energy":"Enerji & Petrokimya","ind.energy.desc":"Boru hattı, rafineri ve enerji santrali ekipman tedariği",
+    "ind.mfg":"Üretim & İmalat","ind.mfg.desc":"Hammadde ve yarı mamul tedariki, JIT lojistik entegrasyonu",
+    "ind.infra":"Altyapı & Kamu","ind.infra.desc":"Kamuya açık ihale süreçleri ve uyum yönetimi",
+    "prob.label":"Operasyonel Zorluklar",
+    "prob.title":"Sektörün <em>kırdığı</em> üç temel süreç",
+    "prob.1.title":"Fiyat Şeffaflığı Eksikliği",
+    "prob.1.desc":"Dağınık iletişim kanalları asimetrik bilgiye yol açar. Rekabetçi kıyaslama olmadan piyasa dalgalanmalarına karşı körce hareket edersiniz.",
+    "prob.1.tag":"Yapısal Açık",
+    "prob.2.title":"Veri Parçalanması",
+    "prob.2.desc":"Kritik belgeler farklı sistemlere dağılmış hâlde tutulur. Fatura ve irsaliyelerin denetim izi kaybolduğunda kurumsal uyumsuzluk riski doğar.",
+    "prob.2.tag":"Kurumsal Risk",
+    "prob.3.title":"Sistemik Gecikme",
+    "prob.3.desc":"Manuel onay hiyerarşileri ve koordinasyon eksikliği, kritik proje gecikmelerine ve bütçe aşımlarına neden olur.",
+    "prob.3.tag":"Atalet",
+    "ba.label":"Consvectum Avantajı","ba.title":"Her soruna karşı <em>somut bir yanıt</em>",
+    "ba.before.badge":"Geleneksel","ba.before.label":"Mevcut Durum",
+    "ba.after.badge":"Consvectum","ba.after.label":"Dijital Yaşam Döngüsü",
+    "ba.b1":"Telefon ve e-posta zincirleri üzerinden dağınık iletişim",
+    "ba.b2":"Manuel normalleştirme gerektiren heterojen teklif formatları",
+    "ba.b3":"Statik tablolarla kısıtlı sipariş izleme",
+    "ba.b4":"3–7 iş günü süren onay döngüleri",
+    "ba.b5":"Reaktif sorgularla manuel lojistik takibi",
+    "ba.a1":"Merkezi RFQ ile eş zamanlı çoklu tedarikçi katılımı",
+    "ba.a2":"Otomatik teklif normalleştirme ve yan yana analitik",
+    "ba.a3":"Birleşik yönetici panosu ile gerçek zamanlı görünürlük",
+    "ba.a4":"4 saatin altında tamamlanan dijital onay döngüsü",
+    "ba.a5":"Tahmine dayalı bildirimler ve coğrafi lojistik entegrasyonu",
+    "steps.label":"Operasyonel İş Akışı","steps.title":"Beş adımda <em>eksiksiz tedarik</em>",
+    "step.1.title":"RFQ Yapılandır","step.1.desc":"Akıllı şablonlar ile teknik şartname ve malzeme listelerini standartlaştırın.",
+    "step.2.title":"Piyasa Katılımı","step.2.desc":"Güvenli ihale ortamında global tedarikçilerden eş zamanlı teklif toplayın.",
+    "step.3.title":"Karşılaştırmalı Analiz","step.3.desc":"Maliyet, teslim süresi ve tedarikçi performansını veri odaklı analiz edin.",
+    "step.4.title":"Güvenli İcra","step.4.desc":"Dijital imzayla sözleşme onayı; otomatik muhasebe ve e-fatura entegrasyonu.",
+    "step.5.title":"Sürekli Gözetim","step.5.desc":"Aktif sevkiyatları coğrafi izleme ile takip edin; değiştirilemez arşiv tutun.",
+    "cta.label":"Stratejik Ortaklık","cta.title":"Platformu <em>canlı görün</em>",
+    "cta.sub":"Danışmanlarımız 24 saat içinde projenize özel çözüm mimarisi tasarlayacak.",
+    "cta.btn1":"Demo Başlat","cta.btn2":"Hakkımızda",
+    "footer.about":"Hakkımızda","footer.investors":"Yatırımcılar",
+    "footer.privacy":"Gizlilik Politikası","footer.kvkk":"KVKK / GDPR",
+    "footer.copy":"© 2026 Consvectum. Tüm hakları saklıdır.",
+    "nav.login":"Giriş / Üye Ol",
+    "portal.menu":"Menü","portal.dashboard":"Panel",
+    "portal.dashboard.label":"Yönetim Paneli",
+    "portal.welcome":"Hoş Geldiniz, <span class=\"gold\" style=\"font-style:italic\">Alıcı Portalı</span>",
+    "portal.new.btn":"Yeni RFQ Oluştur",
+    "th.code":"RFQ Kodu","th.material":"Malzeme","th.qty":"Miktar","th.date":"Tarih",
+    "th.bids":"Teklif","th.status":"Durum","th.action":"İşlem",
+    "status.collecting":"Teklif Toplanıyor","status.review":"Değerlendirmede",
+    "status.done":"Tamamlandı","status.cancelled":"İptal Edildi",
+    "auth.buyer":"Alıcı","auth.supplier":"Tedarikçi",
+    "auth.title.login":"Tekrar Hoş Geldiniz","auth.title.register":"Platforma Katılın",
+    "auth.sub.buyer":"Küresel tedarik zincirine erişin ve taleplerinizi yönetin.",
+    "auth.sub.supplier":"Ürünlerinizi sergileyin ve yeni iş fırsatları yakalayın.",
+    "auth.btn.login":"Giriş Yap","auth.btn.register":"Hesap Oluştur",
+    "auth.toggle.login":"Hesabınız yok mu?","auth.toggle.btn.login":"Üye Olun",
+    "auth.toggle.register":"Zaten hesabınız var mı?","auth.toggle.btn.register":"Giriş Yapın",
+    "auth.back":"Anasayfaya Dön",
+    "cat.label":"Ürün Kataloğu","cat.title":"Sertifikalı <em>Malzeme Kataloğu</em>","cat.instock":"Stokta",
+    "rfq.label":"E-İhale Sistemi","rfq.title":"Teklif Talebi <em>Oluştur</em>",
+    "rfq.submit":"RFQ Gönder — Tedarikçileri Davet Et",
+    "log.label":"Lojistik Takip","log.title":"Sevkiyat <em>İzleme</em>","log.eta":"Tahmini Varış",
+    "inv.label":"Yatırımcı İlişkileri","inv.title":"Büyüme <em>Verisi</em>",
+    "inv.m1":"Toplam İşlem Hacmi","inv.m1s":"Kuruluştan bu yana",
+    "inv.m2":"Kayıtlı Tedarikçi","inv.m2s":"18 ülke",
+    "inv.m3":"Aktif Alıcı","inv.m3s":"EPC & Sanayi",
+    "inv.m4":"Aylık Büyüme","inv.m4s":"Son 6 ay ortalaması",
+    "con.label":"İletişim & Destek","con.title":"Demo <em>Başlatın</em>",
+    "con.submit":"Gönder","con.process.title":"Demo Süreci",
+    "con.process.body":"Talebi aldıktan sonra 24 saat içinde uzmanlarımız sizi arar. Projenize özel demo oturumu planlanır.",
+    "about.label":"Hakkımızda","about.title":"Tedarik dünyasını <em>yeniden tasarlıyoruz</em>",
+    "about.founded":"Kuruluş Yılı","about.countries":"Aktif Ülke","about.volume":"İşlem Hacmi",
+    "about.team":"Ekibimiz",
+    "team.1.name":"Ahmet Kaya","team.1.role":"CEO & Kurucu",
+    "team.2.name":"Selin Öztürk","team.2.role":"CTO",
+    "team.3.name":"Mert Yıldız","team.3.role":"Baş Ürün Sorumlusu"
+  },
+  en: {
+    "hero.eyebrow":"Strategic Procurement Ecosystem",
+    "hero.h1":"Accelerate Procurement<br><em>by 60%</em>",
+    "hero.sub":"Complete price transparency, real-time comparison, and automated lifecycle management — engineered for EPC contractors and industrial leaders.",
+    "hero.cta1":"Request Demo","hero.cta2":"See the Solution",
+    "hero.s1":"Faster Procurement","hero.s2":"Avg. Bid Count","hero.s3":"Transaction Volume","hero.s4":"Countries",
+    "ticker.label":"Market Indices",
+    "ind.label":"Industries Served",
+    "ind.title":"Dedicated infrastructure for <em>critical sectors</em>",
+    "ind.epc":"EPC & Construction","ind.epc.desc":"Large-scale infrastructure, residential and commercial project procurement",
+    "ind.energy":"Energy & Petrochemical","ind.energy.desc":"Pipeline, refinery and power plant equipment sourcing",
+    "ind.mfg":"Manufacturing & Industry","ind.mfg.desc":"Raw material and semi-finished goods sourcing with JIT logistics integration",
+    "ind.infra":"Infrastructure & Public","ind.infra.desc":"Public tender processes and compliance management",
+    "prob.label":"Operational Challenges",
+    "prob.title":"Three core processes <em>broken</em> by the industry",
+    "prob.1.title":"Lack of Price Transparency",
+    "prob.1.desc":"Fragmented communication channels create information asymmetry. Without competitive benchmarking, you navigate market volatility blind.",
+    "prob.1.tag":"Structural Gap",
+    "prob.2.title":"Data Fragmentation",
+    "prob.2.desc":"Critical documents are stored across disparate systems. When invoice and delivery audit trails are lost, corporate compliance risk emerges.",
+    "prob.2.tag":"Corporate Risk",
+    "prob.3.title":"Systemic Delays",
+    "prob.3.desc":"Manual approval hierarchies and coordination gaps cause critical project delays and budget overruns.",
+    "prob.3.tag":"Inertia",
+    "ba.label":"The Consvectum Advantage","ba.title":"A <em>concrete response</em> to every problem",
+    "ba.before.badge":"Traditional","ba.before.label":"Current State",
+    "ba.after.badge":"Consvectum","ba.after.label":"Digital Lifecycle",
+    "ba.b1":"Fragmented communication over phone and email chains",
+    "ba.b2":"Heterogeneous bid formats requiring manual normalization",
+    "ba.b3":"Order tracking limited to static spreadsheets",
+    "ba.b4":"Approval cycles taking 3–7 business days",
+    "ba.b5":"Manual logistics tracking via reactive queries",
+    "ba.a1":"Centralized RFQ with simultaneous multi-supplier engagement",
+    "ba.a2":"Automated bid normalization and side-by-side analytics",
+    "ba.a3":"Unified executive dashboard with real-time visibility",
+    "ba.a4":"Digital approval cycle completed in under 4 hours",
+    "ba.a5":"Predictive notifications and geo-logistics integration",
+    "steps.label":"Operational Workflow","steps.title":"Complete procurement in <em>five steps</em>",
+    "step.1.title":"Configure RFQ","step.1.desc":"Standardize technical specs and material lists with smart templates.",
+    "step.2.title":"Market Engagement","step.2.desc":"Collect simultaneous bids from global suppliers in a secure tender environment.",
+    "step.3.title":"Comparative Analysis","step.3.desc":"Analyze cost, lead time and supplier performance with data-driven tools.",
+    "step.4.title":"Secure Execution","step.4.desc":"Approve contracts with digital signatures; trigger automated accounting and e-invoice.",
+    "step.5.title":"Continuous Oversight","step.5.desc":"Track active shipments via geo-monitoring; maintain an immutable audit archive.",
+    "cta.label":"Strategic Partnership","cta.title":"See the platform <em>live</em>",
+    "cta.sub":"Our advisors will design a solution architecture for your project within 24 hours.",
+    "cta.btn1":"Start Demo","cta.btn2":"About Us",
+    "footer.about":"About","footer.investors":"Investors",
+    "footer.privacy":"Privacy Policy","footer.kvkk":"GDPR / KVKK",
+    "footer.copy":"© 2026 Consvectum. All rights reserved.",
+    "nav.login":"Log In / Sign Up",
+    "portal.menu":"Menu","portal.dashboard":"Dashboard",
+    "portal.dashboard.label":"Management Panel",
+    "portal.welcome":"Welcome to <span class=\"gold\" style=\"font-style:italic\">Buyer Portal</span>",
+    "portal.new.btn":"New RFQ",
+    "th.code":"RFQ Code","th.material":"Material","th.qty":"Qty","th.date":"Date",
+    "th.bids":"Bids","th.status":"Status","th.action":"Action",
+    "status.collecting":"Collecting Bids","status.review":"Under Review",
+    "status.done":"Completed","status.cancelled":"Cancelled",
+    "auth.buyer":"Buyer","auth.supplier":"Supplier",
+    "auth.title.login":"Welcome Back","auth.title.register":"Join the Platform",
+    "auth.sub.buyer":"Access the global supply chain and manage your requests.",
+    "auth.sub.supplier":"Showcase your products and capture new business opportunities.",
+    "auth.btn.login":"Log In","auth.btn.register":"Create Account",
+    "auth.toggle.login":"Don't have an account?","auth.toggle.btn.login":"Sign Up",
+    "auth.toggle.register":"Already have an account?","auth.toggle.btn.register":"Log In",
+    "auth.back":"Back to Home",
+    "cat.label":"Product Catalog","cat.title":"Certified <em>Materials Catalog</em>","cat.instock":"In Stock",
+    "rfq.label":"E-Tender System","rfq.title":"Create <em>Bid Request</em>",
+    "rfq.submit":"Send RFQ — Invite Suppliers",
+    "log.label":"Logistics Tracking","log.title":"Shipment <em>Monitoring</em>","log.eta":"Estimated Arrival",
+    "inv.label":"Investor Relations","inv.title":"Growth <em>Data</em>",
+    "inv.m1":"Total Transaction Volume","inv.m1s":"Since inception",
+    "inv.m2":"Registered Suppliers","inv.m2s":"18 countries",
+    "inv.m3":"Active Buyers","inv.m3s":"EPC & Industry",
+    "inv.m4":"Monthly Growth","inv.m4s":"Last 6-month avg.",
+    "con.label":"Contact & Support","con.title":"Start a <em>Demo</em>",
+    "con.submit":"Send","con.process.title":"Demo Process",
+    "con.process.body":"After receiving your request, our experts will call you within 24 hours. A personalized demo session will be scheduled for your project.",
+    "about.label":"About Us","about.title":"Redesigning the <em>procurement world</em>",
+    "about.founded":"Founded","about.countries":"Active Countries","about.volume":"Transaction Volume",
+    "about.team":"Our Team",
+    "team.1.name":"Ahmet Kaya","team.1.role":"CEO & Founder",
+    "team.2.name":"Selin Öztürk","team.2.role":"CTO",
+    "team.3.name":"Mert Yıldız","team.3.role":"Chief Product Officer"
+  }
+};
+
+let _currentLang = localStorage.getItem('cvLang') || 'tr';
+
+function t(key) {
+  return i18n[_currentLang][key] || i18n['tr'][key] || key;
+}
+
+function applyTranslations() {
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    const val = t(key);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const key = el.getAttribute('data-i18n-html');
+    const val = t(key);
+    if (val) el.innerHTML = val;
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+    const key = el.getAttribute('data-i18n-ph');
+    const val = t(key);
+    if (val) el.placeholder = val;
+  });
+}
+
+function setLang(lang) {
+  _currentLang = lang;
+  localStorage.setItem('cvLang', lang);
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.lang === lang || b.textContent.trim().toLowerCase() === lang);
+  });
+  applyTranslations();
+}
+
+window.t = t;
+window.setLang = setLang;
+window.applyTranslations = applyTranslations;
+window._currentLang = _currentLang;

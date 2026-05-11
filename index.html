@@ -1,0 +1,134 @@
+/* ═══════════════════════════════════════════
+   CONSVECTUM — Navigation & Routing
+═══════════════════════════════════════════ */
+
+const PAGES = ['home','buyer','supplier','auth','investors','contact','about','admin'];
+
+function showPage(name) {
+  PAGES.forEach(p => {
+    const el = document.getElementById('page-' + p);
+    if (el) el.classList.toggle('active', p === name);
+  });
+  // Update active nav link
+  document.querySelectorAll('.nav-link[data-page]').forEach(l => {
+    l.classList.toggle('active', l.dataset.page === name);
+  });
+  window.scrollTo(0, 0);
+  // Save state
+  history.replaceState({page: name}, '', '#' + name);
+  // Lazy init portals
+  if (name === 'buyer' && !window._buyerLoaded) initBuyerPortal();
+  if (name === 'supplier' && !window._supplierLoaded) initSupplierPortal();
+  if (name === 'admin' && !window._adminLoaded) initAdminPanel();
+}
+
+function closeMobileMenu() {
+  document.getElementById('mobile-menu').classList.remove('open');
+  document.getElementById('nav-burger').classList.remove('open');
+}
+
+function toggleMobileMenu() {
+  document.getElementById('mobile-menu').classList.toggle('open');
+  document.getElementById('nav-burger').classList.toggle('open');
+}
+
+function closeAllDropdowns() {
+  document.querySelectorAll('.nav-dropdown').forEach(d => d.classList.remove('open'));
+}
+
+// Scroll effect
+window.addEventListener('scroll', () => {
+  document.getElementById('main-nav').classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Dropdown hover
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.nav-dropdown').forEach(dd => {
+    const btn = dd.querySelector('.nav-dropdown-btn');
+    let timer;
+    dd.addEventListener('mouseenter', () => { clearTimeout(timer); closeAllDropdowns(); dd.classList.add('open'); });
+    dd.addEventListener('mouseleave', () => { timer = setTimeout(() => dd.classList.remove('open'), 180); });
+  });
+
+  // Close dropdowns on outside click
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.nav-dropdown')) closeAllDropdowns();
+  });
+
+  // Hash routing on load
+  const hash = location.hash.replace('#', '') || 'home';
+  const page = PAGES.includes(hash) ? hash : 'home';
+  showPage(page);
+});
+
+// Buyer tab helpers
+function buyerSetTab(btn) {
+  document.querySelectorAll('.sidebar-link[data-tab]').forEach(l => l.classList.remove('active'));
+  btn.classList.add('active');
+  const tab = btn.dataset.tab;
+  document.querySelectorAll('.buyer-tab-panel').forEach(p => p.classList.toggle('active', p.id === 'btab-' + tab));
+}
+
+function buyerSetTabByName(name) {
+  const btn = document.querySelector('.sidebar-link[data-tab="' + name + '"]');
+  if (btn) buyerSetTab(btn);
+}
+
+// Supplier tab helpers
+function supplierSetTab(btn) {
+  document.querySelectorAll('.sidebar-link[data-stab]').forEach(l => l.classList.remove('active'));
+  btn.classList.add('active');
+  const tab = btn.dataset.stab;
+  document.querySelectorAll('.supplier-tab-panel').forEach(p => p.classList.toggle('active', p.id === 'stab-' + tab));
+}
+
+function supplierSetTabByName(name) {
+  const btn = document.querySelector('.sidebar-link[data-stab="' + name + '"]');
+  if (btn) supplierSetTab(btn);
+}
+
+// Admin tab helpers
+function adminSetTab(btn) {
+  document.querySelectorAll('.sidebar-link[data-atab]').forEach(l => l.classList.remove('active'));
+  btn.classList.add('active');
+  const tab = btn.dataset.atab;
+  document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.toggle('active', p.id === 'atab-' + tab));
+}
+
+function adminSetTabByName(name) {
+  const btn = document.querySelector('.sidebar-link[data-atab="' + name + '"]');
+  if (btn) adminSetTab(btn);
+}
+
+// FAQ toggle
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const answer = item.querySelector('.faq-a');
+  const isOpen = btn.classList.contains('open');
+  document.querySelectorAll('.faq-q.open').forEach(b => {
+    b.classList.remove('open');
+    b.closest('.faq-item').querySelector('.faq-a').classList.remove('open');
+  });
+  if (!isOpen) { btn.classList.add('open'); answer.classList.add('open'); }
+}
+
+// ESC key
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (typeof closeBidDrawer === 'function') closeBidDrawer();
+    const bmo = document.getElementById('bid-modal-overlay');
+    if (bmo) bmo.classList.remove('open');
+  }
+});
+
+window.showPage = showPage;
+window.closeMobileMenu = closeMobileMenu;
+window.toggleMobileMenu = toggleMobileMenu;
+window.closeAllDropdowns = closeAllDropdowns;
+window.buyerSetTab = buyerSetTab;
+window.buyerSetTabByName = buyerSetTabByName;
+window.supplierSetTab = supplierSetTab;
+window.supplierSetTabByName = supplierSetTabByName;
+window.adminSetTab = adminSetTab;
+window.adminSetTabByName = adminSetTabByName;
+window.toggleFaq = toggleFaq;
